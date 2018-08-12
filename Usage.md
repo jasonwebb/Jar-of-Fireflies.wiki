@@ -1,3 +1,3 @@
-TODO: describe default behavior
+_TODO: describe default behavior_
 
-TODO: describe button and piezo usage
+_TODO: describe button and piezo usage_
